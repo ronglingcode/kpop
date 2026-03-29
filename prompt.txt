@@ -1,0 +1,3 @@
+take korean lyrics from kickflip/twenty, for each line, add 2 lines:
+1. romanized lyrics
+2. english lyrics, translate it into singable lyrics that has similar syllables.
